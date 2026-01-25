@@ -39,7 +39,44 @@ body{
 }
 
 #card_container{
-    width: 1200px;
+    width: 1100px;
     height: 400px;
-    background: white;
+    /* background: rgb(245, 138, 138); */
+    display: flex;
+    justify-content: space-between;
+}
+
+.card {
+    width: 350px;
+    height: 400px;
+    background: #FFFFFF;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.icon{
+    font-size: 70px;
+    color: red;
+}
+
+#card_title{
+ font-size: 25px;
+ text-transform: uppercase;
+ letter-spacing: 2px;
+ margin: 25px 0;
+}
+
+#paragraph{
+    font-size: 15px;
+    color: #827f7f;
+    font-style: italic;
+}
+
+#btn{
+    color: rgb(233, 197, 197);
+    background: rgb(179, 14, 14);
+    border: none;
+    width: 100px;
+    height: 50px;
+    margin-top: 30px;
 }
