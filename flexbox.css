@@ -1,0 +1,36 @@
+body{
+    background: rgb(79, 71, 71);
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+#containr{
+    width: 70vw;
+    height: 60vh;
+    background: rgb(241, 236, 236);
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    column-gap: 20px;
+    row-gap: 10px;
+   
+  
+
+}
+
+.child{
+    background: red;
+    width: 150px;
+    height: 100px;
+    color: white;
+}
