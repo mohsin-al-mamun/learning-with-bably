@@ -1,0 +1,41 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+}
+
+#container{
+    width: 1280px;
+    height: 100vh;
+    background:#f4f4f4;
+
+}
+#navbar{
+    width: 100%;
+    height: 64px;
+    /* background: rebeccapurple; */
+
+}
+#logo{
+    height: 100%;
+    width: 150px;
+    /* background: red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#logo img{
+    height: 70%;
+}
+#heroSection{
+    width: 100%;
+    height: 700px;
+    background: black;
+}
